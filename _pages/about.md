@@ -12,7 +12,7 @@ redirect_from:
   "Learning from nature to recreate its chemistry — unveiling the elegance of electrons and the beauty of reactivity through theory and computation."
 </blockquote>
 
-Hello! I am **Chao Wang**, a Postdoctoral Associate in the Department of Chemistry at the **University of Pittsburgh**, working with Prof. [Peng Liu](https://www.chem.pitt.edu/person/peng-liu) since May 2026. My research lies at the intersection of theoretical and computational chemistry, bioinorganic chemistry, and organometallic catalysis.
+Hello! I am **Chao Wang**, a Postdoctoral Associate in the Department of Chemistry at the **University of Pittsburgh**, working with Prof. [Peng Liu](https://www.chem.pitt.edu/people/peng-liu) since May 2026. My research lies at the intersection of theoretical and computational chemistry, bioinorganic chemistry, and organometallic catalysis.
 
 Previously (May 2023 – April 2026), I was a Postdoctoral Researcher in the Department of Chemistry at **The Pennsylvania State University** with Dr. [Elvira R. Sayfutyarova](https://science.psu.edu/chem/people/evs5812), collaborating closely with the experimental bioinorganic groups of Profs. [J. Martin Bollinger Jr. and Carsten Krebs](https://sites.psu.edu/bollingerkrebsgroup/) on multiscale QM/MM and spectroscopic modeling of nonheme Fe(II)/2-oxoglutarate–dependent oxygenases and halogenases. From January 2020 to March 2023, I conducted postdoctoral research at **Peking University** with Prof. [Yundong Wu](https://www.chem.pku.edu.cn/en/People/AcademicStaff/c5bc1350b7ab4f3cb8a5f9e4d20b07f4.htm), focusing on computational physical organic chemistry and transition-metal reaction mechanisms.
 
