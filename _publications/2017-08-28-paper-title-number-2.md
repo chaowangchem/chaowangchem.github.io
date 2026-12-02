@@ -2,7 +2,7 @@
 title: "💻 Convergent Theoretical Prediction of Reactive Oxidant Structures in Diiron Arylamine Oxygenases AurF and CmlI: Peroxo or Hydroperoxo?"
 collection: publications
 category: manuscripts
-permalink: /publication/2010-10-01-paper-title-number-2
+permalink: /publication/2017-08-28-paper-title-number-2
 date: 2017-08-28
 venue: 'Journal of the American Chemical Society'
 paperurl: 'https://pubs.acs.org/doi/10.1021/jacs.7b06343'

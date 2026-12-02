@@ -1,43 +1,50 @@
 ---
 layout: archive
 permalink: /
-title: >
-  <div style="text-align: right;">
-    <i>Nature speaks in numbers.<br>Through theory and computation, <br>I interpret them as the language of chemistry<br> — unveiling the elegance of electrons and the beauty of reactivity.</i>
-  </div>
+title: "About Me"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-<br>Hello! I am Chao Wang. Since May 2023 I have been a postdoctoral researcher in the Department of Chemistry at Pennsylvania State University. Supported by the computational resources and funding of Dr. [Elvira Sayfutyarova](https://science.psu.edu/chem/people/evs5812) and additional funding from Professors [Bollinger and Krebs](https://sites.psu.edu/bollingerkrebsgroup/), I have led and independently executed multiscale simulations of nonheme Fe(II)/2-oxoglutarate–dependent enzymes. Working closely with experimentalists in the Bollinger–Krebs groups, I integrate first-hand experimental data into my models; this theory–experiment synergy enables me to predict and analyze the electronic and geometric structures of key intermediates and to elucidate the reaction mechanisms of non-heme iron enzymes.
+<blockquote style="font-style: italic; color: #555; border-left: 3px solid #007acc; padding-left: 1rem; margin: 0.5rem 0 1.5rem 0;">
+  "Learning from nature to recreate its chemistry — unveiling the elegance of electrons and the beauty of reactivity through theory and computation."
+</blockquote>
 
-I received my Ph.D. in Chemistry (theoretical and computational chemistry) in 2019 from the Institute of Chemistry, Chinese Academy of Sciences / University of the Chinese Academy of Sciences, advisor: Prof. [Hui Chen](https://www.webofscience.com/wos/author/record/B-5666-2012). From September 2017 to March 2019, I was a joint-training doctoral student at the Hebrew University of Jerusalem under Prof. [Sason Shaik](https://scholar.google.com/citations?hl=zh-CN&user=00k1P-YAAAAJ&view_op=list_works&sortby=pubdate), a prominent theoretical chemist. I earned my B.Sc. in Chemistry Education in 2014 from Shandong University of Technology. After completing my doctorate, I conducted postdoctoral research at Peking University with Prof. [Yundong Wu](https://www.chem.pku.edu.cn/en/People/AcademicStaff/c5bc1350b7ab4f3cb8a5f9e4d20b07f4.htm), focusing on computational physical organic chemistry and organometallic reaction mechanisms.
+Hello! I am **Chao Wang**, a Postdoctoral Associate in the Department of Chemistry at the **University of Pittsburgh**, working with Prof. [Peng Liu](https://www.chem.pitt.edu/person/peng-liu) since May 2026. My research lies at the intersection of theoretical and computational chemistry, bioinorganic chemistry, and organometallic catalysis.
 
-Please visit the [Research](https://iloveiron.github.io/teaching/) & [Publications](https://iloveiron.github.io/publications/) page to learn more about my work and papers. I am preparing for an independent academic career and plan to establish a research program that integrates theoretical method development, multiscale modeling, and spectroscopy-oriented simulations to address fundamental problems in bioinorganic and transition-metal catalysis. My long-term goal is to build a mechanism-driven, prediction-centered computational laboratory that closely interacts with experiment and provides quantitative insight into reactivity, selectivity, and electronic-structure control. A schematic overview of my planned future research directions is shown below.
+Previously (May 2023 – April 2026), I was a Postdoctoral Researcher in the Department of Chemistry at **The Pennsylvania State University** with Dr. [Elvira R. Sayfutyarova](https://science.psu.edu/chem/people/evs5812), collaborating closely with the experimental bioinorganic groups of Profs. [J. Martin Bollinger Jr. and Carsten Krebs](https://sites.psu.edu/bollingerkrebsgroup/) on multiscale QM/MM and spectroscopic modeling of nonheme Fe(II)/2-oxoglutarate–dependent oxygenases and halogenases. From January 2020 to March 2023, I conducted postdoctoral research at **Peking University** with Prof. [Yundong Wu](https://www.chem.pku.edu.cn/en/People/AcademicStaff/c5bc1350b7ab4f3cb8a5f9e4d20b07f4.htm), focusing on computational physical organic chemistry and transition-metal reaction mechanisms.
 
-Research Vision
-======
-I am passionate about applying theoretical and computational chemistry to investigate first-row transition-metal enzymes and transition-metal catalysts, deciphering their complex electronic states, reactivity, and structures to uncover new catalytic concepts and mechanisms. My current work combines multiscale QM/MM with Mössbauer spectroscopy simulations and molecular dynamics to predict and interpret transient reactive intermediates’ electronic structures, reaction snapshots, and novel chemistry. I also extend kinetics-based theoretical spectroscopy—encompassing rate-constant calculations, model development, kinetic isotope-effect simulations, and quantum-tunneling corrections—to guide electronic-structure and mechanistic insights. In parallel, I explore oriented electric-field effects in metalloenzyme and organometallic catalysis and perform comprehensive analyses of elementary steps in classic transition-metal reactions using explicit-solvent models that capture diverse hydrogen-bonding environments.
+I earned my Ph.D. in Theoretical and Computational Chemistry in 2019 from the **Institute of Chemistry, Chinese Academy of Sciences (ICCAS)** under the supervision of Prof. [Hui Chen](https://www.webofscience.com/wos/author/record/B-5666-2012), and spent 2017–2019 as a Visiting Ph.D. Student at the **Hebrew University of Jerusalem** with Prof. [Sason Shaik](https://scholar.google.com/citations?user=00k1P-YAAAAJ&hl=en). I received my B.Sc. in Chemistry Education in 2014 from Shandong University of Technology.
 
-Research Interests
-======
-1. &nbsp;<b>Prediction of Transient Reactive Intermediates:</b> Specialized in identifying and characterizing short-lived mechanistically crucial species using DFT and QM/MM approaches.
-1. &nbsp;<b>Electric Field Effects in Catalysis:</b> Experienced in analyzing both external electric fields (EEF) and protein-intrinsic electric fields, revealing their roles in modulating reactivity, selectivity, and transition-state stabilization.
-1. &nbsp;<b>Computational Bioinorganic Chemistry:</b> Mechanistic investigations of heme enzymes, non-heme Fe(II) enzymes, diiron oxygenases, and synthetic model complexes using integrated MD, QM/MM, and DFT workflows.
-1. &nbsp;<b>Organometallic Reaction Mechanisms:</b> Investigation of transition-metal-catalyzed transformations involving C–H activation, radical intermediates, and multistep reaction pathways.
-1. &nbsp;<b>Spectroscopy-Oriented Modeling:</b> Simulation of Mössbauer, EPR, and Raman spectra to support structural assignment of reactive species and intermediates.
-1. &nbsp;<b>Quantum Tunneling and KIEs:</b> Modeling hydrogen transfer processes with tunneling corrections to interpret and predict kinetic isotope effects.
-1. &nbsp;<b>Theory-Experiment Integration:</b> Providing mechanistic rationale and structural insight to support the design and interpretation of catalytic systems studied experimentally.
+Please explore my [Research](/research/) and [Publications](/publications/) pages to learn more about my work.
 
-Awards & Honors
-------
-1. &nbsp;Merit Students of University of Chinese Academy of Sciences, <i>2016</i>
-1. &nbsp;ICCAS Youth Science Award of Excellence, <i>2016</i>
-1. &nbsp;Corporate Scholarship from GUOJIA New Material, <i>2017</i>
-1. &nbsp;ICCAS Youth Science Award of Excellence, <i>2017</i>
-1. &nbsp;Hebrew University of Jerusalem-CSC Joint Sponsored Scholarship, <i>2017</i>
-1. &nbsp;Director Award of Institute of Chemistry Chinese Academy of Sciences, <i>2018</i>
-1. &nbsp;National Scholarship for Doctoral Students, <i>2018</i>
-1. &nbsp;Judge’s Award at 16th Annual Postdoctoral Research Symposium Poster Session, <i>2023</i>
+## Research Vision
+
+I apply theoretical and computational chemistry to investigate first-row transition-metal enzymes and transition-metal catalysts, deciphering their complex electronic structures, transient reactive intermediates, and reaction mechanisms to uncover new catalytic concepts. My work integrates multiscale QM/MM, molecular dynamics, and spectroscopy-oriented simulations (Mössbauer, EPR, XAS, Raman) with kinetics-based modeling (rate constants, kinetic isotope effects, and quantum tunneling) and oriented electric-field analysis. My long-term goal is to build a mechanism-driven, prediction-centered computational research program that works hand-in-hand with experiment to achieve quantitative control over reactivity and selectivity.
+
+## Recent News
+
+- **Jul 2026** — Our collaborative experimental–computational study on C(sp<sup>3</sup>)–H fluorination barriers in the Fe/2OG halogenase BesD was published in *J. Am. Chem. Soc.* ([10.1021/jacs.6c03646](https://doi.org/10.1021/jacs.6c03646)).
+- **Jun 2026** — Presented a poster on ethylene-forming enzyme (EFE) mechanisms at the **Houk Research Conference**.
+- **May 2026** — Joined Prof. Peng Liu's group at the **University of Pittsburgh** as a Postdoctoral Associate.
+- **Nov 2025** — Our joint study on radical–polar crossover vs. alkene formation in microbial EFE was published in *J. Am. Chem. Soc.* ([10.1021/jacs.5c13787](https://pubs.acs.org/doi/abs/10.1021/jacs.5c13787)).
+- **Jul 2025** — Selected to give an oral presentation at the **Postdoc-to-PI Symposium**, Penn State Chemistry.
+- **Mar–Apr 2025** — Three papers published in *J. Org. Chem.* (sole & corresponding author), *J. Phys. Chem. B*, and *ACS Catal.*
+
+## Media Coverage
+
+- ***JACS Spotlights*** (May 2019) — *"An External Electric Field Acts as Tweezers in Activating Halogen Bonds"* highlighting *J. Am. Chem. Soc.* **2019**, *141*, 7122.
+- ***Chemical & Engineering News (C&EN)*** (Apr 2019) — *"Electric Field Could Spark Normally Unlikely Halide Reaction"* featuring *J. Am. Chem. Soc.* **2019**, *141*, 7122.
+- **UCAS News & ICCAS News** (Oct 2017) — *"Series of Advances in Theoretical Prediction of Oxygenated Intermediates in Diiron Oxygenases"* featuring *J. Phys. Chem. Lett.* **2016**, *7*, 4427 and *J. Am. Chem. Soc.* **2017**, *139*, 13038.
+
+## Selected Honors & Awards
+
+- **Judge’s Award**, Annual Postdoctoral Research Symposium, Penn State (*2023*)
+- **Shenzhen Overseas High-Level Talent**, Shenzhen Municipal Government (*2020*)
+- **National Scholarship for Doctoral Students**, Ministry of Education of China (*2018*)
+- **Director Award**, Institute of Chemistry, CAS — highest graduate honor of the Institute (*2018*)
+- **Hebrew University of Jerusalem–CSC Joint Ph.D. Scholarship** (*2017*)
+- **Youth Scientist Excellence Award**, Institute of Chemistry, CAS (*2016, 2017*)
+- **Outstanding Student Award**, University of Chinese Academy of Sciences (*2016*)

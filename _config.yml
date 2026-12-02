@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "👋 Welcome!"
+title                    : "Chao Wang"
 title_separator          : "-"
 name                     : &name "Chao Wang"
-description              : &description "Personal description"
+description              : &description "Chao Wang, Ph.D. — Theoretical & Computational Chemistry. Metalloenzyme catalysis, electric-field effects, and transition-metal reaction mechanisms."
 url                      : https://chaowangchem.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "chaowangchem/chaowangchem.github.io"
@@ -26,7 +26,7 @@ author:
   name             : "Chao Wang, Ph.D."
   pronouns         : "👨‍🔬 Postdoc at Pitt<br>💻 Theoretical & Computational Chemistry"  
   bio              : "💬 Learning from nature to recreate its chemistry"
-  location         : "USA"
+  location         : "Pittsburgh, PA, USA"
   employer         : "University of Pittsburgh"
   uri              : # URL
   email            : "wangchao.chem@gmail.com" 
@@ -34,7 +34,7 @@ author:
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?hl=zh-CN&user=VSzA3FQAAAAJ"
+  googlescholar    : "https://scholar.google.com/citations?user=VSzA3FQAAAAJ&hl=en"
   impactstory      : # URL
   orcid            : "https://orcid.org/0000-0001-5664-2350"
   semantic         : # URL
@@ -46,7 +46,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : # "academicpages"
+  github           : "chaowangchem"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
@@ -78,10 +78,10 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
+  manuscripts:
+    title: 'Peer-Reviewed Journal Articles'
   books:
     title: 'Books'
-  manuscripts:
-    title: 'Journal Articles'    
   conferences:
     title: 'Conference Papers'
 
